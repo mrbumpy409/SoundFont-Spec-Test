@@ -3,7 +3,9 @@ Test the quality of the sample interpolation method used by a SF2 or SFZ sampler
 
 *Updated 2/8/25 by S. Christian Collins*
 
-Sample interpolation (aka "resampling") is an algorithm used to handle how an audio sample is played outside of its native sample rate. There are many resampling methods that attempt to balance sound quality vs. CPU usage. Simple methods, such as "linear", require little CPU, but have poor sound quality vs. something like "sinc", which can recreate a sound at different pitches with little to no distortion to the sound.
+:memo: _**NOTE:** The FluidSynth test results in this document are outdated and no longer reflect the current state of FluidSynth. This test and all results will be updated and improved in the future._
+
+Sample interpolation (aka "resampling") is an algorithm used to handle how an audio sample is played outside of its native sample rate. There are many resampling methods that attempt to balance sound quality vs. CPU usage. Simple methods, such as "linear", require little CPU, but have poor sound quality vs. something like "sinc", which can play a sound at a different rate/pitch with little to no distortion to the sound.
 
 ## Instructions
 

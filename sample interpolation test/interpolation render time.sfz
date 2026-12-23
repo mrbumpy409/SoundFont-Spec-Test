@@ -1,0 +1,57 @@
+<control>
+default_path=samples/
+
+<master>
+//sample_quality=4
+volume=-11.8
+resonance=4
+ampeg_attack=1.36  ampeg_release=4
+fileg_release=7.1  fileg_depth=1000
+pitchlfo_depth=18
+cutoff_cc131=-2400
+cutoff_curvecc131=2
+
+<group>
+pitchlfo_freq=6  tune=-6  pan=0
+<region> sample=Wave_Saw_033.wav  pitch_keycenter=33  lokey=0   hikey=39   cutoff=500
+<region> sample=Wave_Saw_045.wav  pitch_keycenter=45  lokey=40  hikey=51   cutoff=600
+<region> sample=Wave_Saw_057.wav  pitch_keycenter=57  lokey=52  hikey=63   cutoff=800
+<region> sample=Wave_Saw_069.wav  pitch_keycenter=69  lokey=64  hikey=75   cutoff=1100
+<region> sample=Wave_Saw_081.wav  pitch_keycenter=81  lokey=76  hikey=87   cutoff=1500
+<region> sample=Wave_Saw_093.wav  pitch_keycenter=93  lokey=88  hikey=108  cutoff=2000
+
+<group>
+pitchlfo_freq=4  tune=-3  pan=-10
+<region> sample=Wave_Saw_033.wav  pitch_keycenter=33  lokey=0   hikey=39   cutoff=500
+<region> sample=Wave_Saw_045.wav  pitch_keycenter=45  lokey=40  hikey=51   cutoff=600
+<region> sample=Wave_Saw_057.wav  pitch_keycenter=57  lokey=52  hikey=63   cutoff=800
+<region> sample=Wave_Saw_069.wav  pitch_keycenter=69  lokey=64  hikey=75   cutoff=1100
+<region> sample=Wave_Saw_081.wav  pitch_keycenter=81  lokey=76  hikey=87   cutoff=1500
+<region> sample=Wave_Saw_093.wav  pitch_keycenter=93  lokey=88  hikey=108  cutoff=2000
+
+<group>
+pitchlfo_freq=5  tune=0  pan=-20
+<region> sample=Wave_Saw_033.wav  pitch_keycenter=33  lokey=0   hikey=39   cutoff=500
+<region> sample=Wave_Saw_045.wav  pitch_keycenter=45  lokey=40  hikey=51   cutoff=600
+<region> sample=Wave_Saw_057.wav  pitch_keycenter=57  lokey=52  hikey=63   cutoff=800
+<region> sample=Wave_Saw_069.wav  pitch_keycenter=69  lokey=64  hikey=75   cutoff=1100
+<region> sample=Wave_Saw_081.wav  pitch_keycenter=81  lokey=76  hikey=87   cutoff=1500
+<region> sample=Wave_Saw_093.wav  pitch_keycenter=93  lokey=88  hikey=108  cutoff=2000
+
+<group>
+pitchlfo_freq=7  tune=3  pan=20
+<region> sample=Wave_Saw_033.wav  pitch_keycenter=33  lokey=0   hikey=39   cutoff=500
+<region> sample=Wave_Saw_045.wav  pitch_keycenter=45  lokey=40  hikey=51   cutoff=600
+<region> sample=Wave_Saw_057.wav  pitch_keycenter=57  lokey=52  hikey=63   cutoff=800
+<region> sample=Wave_Saw_069.wav  pitch_keycenter=69  lokey=64  hikey=75   cutoff=1100
+<region> sample=Wave_Saw_081.wav  pitch_keycenter=81  lokey=76  hikey=87   cutoff=1500
+<region> sample=Wave_Saw_093.wav  pitch_keycenter=93  lokey=88  hikey=108  cutoff=2000
+
+<group>
+pitchlfo_freq=3  tune=6  pan=10
+<region> sample=Wave_Saw_033.wav  pitch_keycenter=33  lokey=0   hikey=39   cutoff=500
+<region> sample=Wave_Saw_045.wav  pitch_keycenter=45  lokey=40  hikey=51   cutoff=600
+<region> sample=Wave_Saw_057.wav  pitch_keycenter=57  lokey=52  hikey=63   cutoff=800
+<region> sample=Wave_Saw_069.wav  pitch_keycenter=69  lokey=64  hikey=75   cutoff=1100
+<region> sample=Wave_Saw_081.wav  pitch_keycenter=81  lokey=76  hikey=87   cutoff=1500
+<region> sample=Wave_Saw_093.wav  pitch_keycenter=93  lokey=88  hikey=108  cutoff=2000
